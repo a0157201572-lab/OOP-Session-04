@@ -27,8 +27,7 @@ namespace OOP_Assignment_4
             }
 
             // Question 1: Convert Shipment into an Abstract Class
-            // Change the Shipment class into an abstract class. It should still contain:
-            // TrackingCode, Description, Weight (decimal), DeliveryFee (decimal), Destination.
+            
 
             public abstract class Shipment
             {
@@ -132,7 +131,6 @@ namespace OOP_Assignment_4
                 }
 
                 // Question 2: Create Abstract Members
-                // Add abstract property decimal EstimatedCost and abstract method void PrintShipment().
 
                 public abstract decimal EstimatedCost { get; }
 
@@ -140,8 +138,7 @@ namespace OOP_Assignment_4
             }
 
             // Question 3: Update All Shipment Types
-            // StandardShipment, ExpressShipment, and InternationalShipment inherit from Shipment
-            // and implement EstimatedCost and PrintShipment() using their own calculation and output.
+
 
             public class StandardShipment : Shipment, ITrackable, IInsurable
             {
@@ -316,8 +313,6 @@ namespace OOP_Assignment_4
             }
 
             // Question 4: Create ITrackable
-            // Create an interface containing string GetTrackingStatus().
-            // Every shipment type implements this interface.
 
             public interface ITrackable
             {
@@ -325,17 +320,13 @@ namespace OOP_Assignment_4
             }
 
             // Question 5: Create IInsurable
-            // Create an interface containing decimal CalculateInsurance().
-            // StandardShipment: 5%, ExpressShipment: 8%, InternationalShipment: 12%.
-
+            
             public interface IInsurable
             {
                 decimal CalculateInsurance();
             }
 
             // Question 6: Create DeliveryReport
-            // PrintShipment(ITrackable shipment) prints tracking status.
-            // PrintInsurance(IInsurable shipment) prints insurance cost.
 
             public static class DeliveryReport
             {
@@ -372,8 +363,6 @@ namespace OOP_Assignment_4
             }
 
             // Question 7: Update DeliveryCenter
-            // Add PrintTrackingStatuses() to loop through all shipments
-            // and print their tracking status using ITrackable.
 
             public class DeliveryCenter
             {
